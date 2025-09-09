@@ -1,0 +1,7 @@
+langchain==0.3.26
+langchain-openai==0.3.27
+langchain-community==0.3.26
+langchain-text-splitters==0.3.8
+youtube-transcript-api==1.2.2
+python-dotenv==1.1.1
+faiss-cpu
