@@ -9,7 +9,7 @@ This project is built to fetch YouTube video transcripts using the `youtube-tran
 
 ---
 
-## 🔧 Installation
+## 🔧 Installation steps
 
 1. **Clone the repository:**
 
